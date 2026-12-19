@@ -227,7 +227,9 @@ jobs:
         with:
           repository: 'liketrek/TREK'
           path: './TREK'
-          sparse-checkout: plugin-sdk
+          sparse-checkout: |
+            plugin-sdk
+            server/src/nest/plugins/runtime
           sparse-checkout-cone-mode: true
 
       - name: Setup Python
