@@ -4,7 +4,7 @@
 
 chip('shortened'|chip('已缩短'
 `Days ${view.start_day}-${view.end_day}, no longer in this trip`|`第 ${view.start_day}-${view.end_day} 天，已超出当前行程`
-'chip('outside the trip'|chip('超出行程范围'
+chip('outside the trip'|chip('超出行程范围'
 plural(c.places, 'place', 'places')|plural(c.places, '个地点', '个地点')
 plural(c.bookings, 'booking', 'bookings')|plural(c.bookings, '个预订', '个预订')
 plural(c.stays, 'stay', 'stays')|plural(c.stays, '处住宿', '处住宿')
