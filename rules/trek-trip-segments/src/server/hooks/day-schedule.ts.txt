@@ -3,5 +3,6 @@
 @DELIMITER=|
 
 `${safeLabel(view.name, view.index)} begins - leg ${i + 1} of ${total}, ${plural(view.effLength, 'day', 'days')}`|`${safeLabel(view.name, view.index)} 开始 - 第 ${i + 1}/${total} 个行程段，共 ${plural(view.effLength, '天', '天')}`
+`${label}, travel day from ${safeLabel(from.name, from.index)}`|`${label}，衔接日：从 ${safeLabel(from.name, from.index)} 出发`
 label: `${safeLabel(view.name, view.index)} ends`|label: `${safeLabel(view.name, view.index)} 结束`
 `${safeLabel(view.name, view.index)} ends`|`${safeLabel(view.name, view.index)} 结束`

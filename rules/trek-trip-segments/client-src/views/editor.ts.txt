@@ -7,7 +7,7 @@
 'Pick a valid colour.'|'请选择有效的颜色。'
 'The last day has to be on or after the first day.'|'结束日不能早于起始日。'
 'That is past the last day of the trip.'|'所选日期超出行程结束日。'
-'Those days already belong to another leg.'|'这些日期已属于其他行程段。'
+'Those days already belong to another leg. Legs can share only a travel day: the last day of one and the first of the next.'|'所选日期与其他行程段重叠。相邻两段只能共享一个衔接日，即前一段的结束日和后一段的起始日。'
 `A trip can have at most ${MAX_SEGMENTS_PER_TRIP} legs.`|`一个行程最多可有 ${MAX_SEGMENTS_PER_TRIP} 个行程段。`
 `Day ${day.pos}`|`第 ${day.pos} 天`
 attrs: { type: 'color', 'aria-label': 'Custom colour', title: 'Choose a custom colour' }|attrs: { type: 'color', 'aria-label': '自定义颜色', title: '自定义颜色' }

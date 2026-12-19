@@ -5,6 +5,7 @@
 plural(day.places.length, 'place', 'places')|plural(day.places.length, '个地点', '个地点')
 plural(day.notes.length, 'note', 'notes')|plural(day.notes.length, '条备注', '条备注')
 `Day ${day.pos}`|`第 ${day.pos} 天`
+`travel day · ${day.travel.from} → ${day.travel.to}`|`衔接日：${day.travel.from} → ${day.travel.to}`
 summary.join(', ') || 'nothing planned'|summary.join('、') || '暂无安排'
 place.name ?? 'Unnamed place'|place.name ?? '未命名地点'
 'Nothing planned for this day.'|'这一天暂无安排。'

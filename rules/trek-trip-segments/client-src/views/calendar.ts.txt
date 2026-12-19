@@ -2,7 +2,7 @@
 @TARGET=client-src/views/calendar.ts
 @DELIMITER=|
 
-segment ? segment.name : 'Not in any leg'|segment ? segment.name : '未分段'
+segment ? (next ? `Travel day: ${segment.name} → ${next.name}` : segment.name) : 'Not in any leg'|segment ? (next ? `衔接日：${segment.name} → ${next.name}` : segment.name) : '未分段'
 `Day ${cell.pos}`|`第 ${cell.pos} 天`
 el('span', { class: 'seg-cal-pos', text: `D${cell.pos}` })|el('span', { class: 'seg-cal-pos', text: `第${cell.pos}天` })
 plural(cell.day.assignmentCount, 'place', 'places')|plural(cell.day.assignmentCount, '个地点', '个地点')
